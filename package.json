@@ -1,0 +1,27 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tavily/core": "^0.7.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "google-search-results-nodejs": "^2.1.0",
+    "groq-sdk": "^0.37.0",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11",
+    "openai": "^6.17.0",
+    "serpapi": "^2.2.1",
+    "uuid": "^13.0.0"
+  }
+}
